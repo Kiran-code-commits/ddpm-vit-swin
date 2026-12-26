@@ -1,0 +1,9 @@
+# private dataset
+data/
+Data/
+*.zip
+
+# checkpoints and generated files
+*.pt
+figs/
+.ipynb_checkpoints/

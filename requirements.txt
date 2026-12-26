@@ -1,0 +1,10 @@
+torch
+torchvision
+diffusers
+timm>=1.0
+numpy
+pandas
+matplotlib
+pillow
+scikit-learn
+jupyter
